@@ -1,0 +1,17 @@
+# Virtual Environments
+venv/
+env/
+.env
+
+# Cache & Compiled
+__pycache__/
+*.pyc
+
+# Application Data
+config.json
+records/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store

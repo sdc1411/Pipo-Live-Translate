@@ -1,0 +1,11 @@
+PyQt6
+pyaudiowpatch
+websockets
+PyQt6
+google-genai
+python-dotenv
+torch
+transformers
+sentencepiece
+protobuf
+numpy
